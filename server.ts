@@ -6,7 +6,7 @@ import { GoogleGenAI } from '@google/genai';
 
 dotenv.config();
 
-const PORT = 3000;
+const PORT = Number(process.env.PORT)   3000;
 
 // Lazy initializer for GoogleGenAI
 let aiInstance: GoogleGenAI | null = null;
