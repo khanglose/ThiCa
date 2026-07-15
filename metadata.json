@@ -1,0 +1,6 @@
+{
+  "name": "Thi Nhạc",
+  "description": "Mạng xã hội thơ văn tinh tế, tích hợp không gian sáng tác và trợ lý thơ AI chuyên nghiệp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
